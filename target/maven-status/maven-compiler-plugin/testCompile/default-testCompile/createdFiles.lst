@@ -1,0 +1,4 @@
+com\art\life\runner\TestRunner.class
+com\art\life\hooks\AppHook.class
+com\art\life\steps\SwagLabLandPageSteps.class
+com\art\life\steps\LoginSteps.class

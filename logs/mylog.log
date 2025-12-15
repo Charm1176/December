@@ -1,0 +1,73 @@
+15:39:49.494 [main] INFO  - invoking the browser
+15:39:51.232 [main] INFO  - url opened
+15:39:51.238 [main] INFO  - usernane is entering
+15:39:51.505 [main] INFO  - usernane is enteredstandard_user
+15:39:51.505 [main] INFO  - password is entering
+15:39:51.624 [main] INFO  - usernane is enteredsecret_sauce
+15:39:51.873 [main] INFO  - login button clicked
+15:39:52.027 [main] INFO  - verified loggo
+15:39:52.183 [main] INFO  - Back pack added to cart
+15:39:52.294 [main] INFO  - Tshirt added to cart
+15:39:52.430 [main] INFO  - clicked on cartcontainer
+15:39:55.786 [main] INFO  - clicked on checkout
+15:39:55.827 [main] INFO  - verified checkout page
+15:39:55.982 [main] INFO  - entered checkout fname champ
+15:39:56.097 [main] INFO  - entered checkout lname champ
+15:39:56.234 [main] INFO  - entered checkout postalcode 444444
+15:39:56.453 [main] INFO  - verified total sum
+15:39:56.569 [main] INFO  - clicked on finish
+15:39:56.947 [main] INFO  - Quit the browser15:50:39.297 [main] INFO  - invoking the browser
+15:50:40.662 [main] INFO  - url opened
+15:50:40.670 [main] INFO  - usernane is entering
+15:50:40.852 [main] INFO  - usernane is enteredstandard_user
+15:50:40.857 [main] INFO  - password is entering
+15:50:40.974 [main] INFO  - usernane is enteredsecret_sauce
+15:50:41.183 [main] INFO  - login button clicked
+15:50:41.282 [main] INFO  - verified loggo
+15:50:41.399 [main] INFO  - Back pack added to cart
+15:50:41.492 [main] INFO  - Tshirt added to cart
+15:50:41.597 [main] INFO  - clicked on cartcontainer
+15:50:41.745 [main] INFO  - clicked on checkout
+15:50:45.819 [main] INFO  - verified checkout page
+15:50:46.001 [main] INFO  - entered checkout fname champ
+15:50:46.129 [main] INFO  - entered checkout lname champ
+15:50:46.258 [main] INFO  - entered checkout postalcode 444444
+15:50:46.460 [main] INFO  - verified total sum
+15:50:46.582 [main] INFO  - clicked on finish
+15:50:46.955 [main] INFO  - Quit the browser
+13:26:14.746 [main] INFO  - invoking the browser
+13:26:16.543 [main] INFO  - url opened
+13:26:16.557 [main] INFO  - usernane is entering
+13:26:16.825 [main] INFO  - usernane is enteredstandard_user
+13:26:16.829 [main] INFO  - password is entering
+13:26:17.004 [main] INFO  - usernane is enteredsecret_sauce
+13:26:17.241 [main] INFO  - login button clicked
+13:26:17.365 [main] INFO  - verified loggo
+13:26:17.555 [main] INFO  - Back pack added to cart
+13:26:17.699 [main] INFO  - Tshirt added to cart
+13:26:17.808 [main] INFO  - clicked on cartcontainer
+13:26:24.411 [main] INFO  - clicked on checkout
+13:26:24.449 [main] INFO  - verified checkout page
+13:26:24.589 [main] INFO  - entered checkout fname is champ
+13:26:24.707 [main] INFO  - entered checkout lname is champ
+13:26:24.823 [main] INFO  - entered checkout postalcode is 444444
+13:26:25.033 [main] INFO  - verified total sum
+13:26:25.151 [main] INFO  - clicked on finish
+13:26:25.467 [main] INFO  - Quit the browser
+17:17:28.137 [main] INFO  - invoking the browser
+17:17:30.204 [main] INFO  - url opened
+17:17:30.208 [main] INFO  - usernane is entering
+17:17:30.417 [main] INFO  - usernane is enteredstandard_user
+17:17:30.418 [main] INFO  - password is entering
+17:17:30.522 [main] INFO  - usernane is enteredsecret_sauce
+17:17:30.741 [main] INFO  - login button clicked
+17:17:30.860 [main] INFO  - verified loggo
+17:17:31.014 [main] INFO  - Back pack added to cart
+17:17:31.108 [main] INFO  - Tshirt added to cart
+17:17:31.203 [main] INFO  - clicked on cartcontainer
+17:17:31.298 [main] INFO  - clicked on checkout
+17:17:31.330 [main] INFO  - verified checkout page
+17:17:31.444 [main] INFO  - entered checkout fname is champ
+17:17:31.527 [main] INFO  - entered checkout lname is champ
+17:17:31.630 [main] INFO  - entered checkout postalcode is 444444
+17:17:42.302 [main] INFO  - Quit the browser
